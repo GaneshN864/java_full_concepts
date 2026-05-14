@@ -1,0 +1,3 @@
+good           --Submitted
+bad            --Submitted
+not bad         --Submitted

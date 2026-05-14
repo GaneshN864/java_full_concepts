@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+
+<employees xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="practiceXSD.xsd">
+
+	<employee>
+	<name>ganesh</name>
+		<age>21</age>
+		<department>CSE</department>
+	</employee>
+
+	<employee >
+		<name>kamal</name>
+		<age>22</age>
+		<department>BCA</department>
+	</employee>
+
+</employees>
+
+

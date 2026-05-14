@@ -1,0 +1,41 @@
+19/11/2025 10:22:26 INFO  LogExample - this is a log using logger.info()
+19/11/2025 10:22:26 DEBUG LogExample - this is the Debug function
+19/11/2025 10:22:26 ERROR LogExample - Arithmatic Exception
+
+19/11/2025 10:40:14 INFO  trainee.Logging.LogExample - this is a log using logger.info()
+19/11/2025 10:40:14 DEBUG trainee.Logging.LogExample - this is the Debug function
+19/11/2025 10:40:14 ERROR trainee.Logging.LogExample - Arithmatic Exception
+
+19/11/2025 10:58:47 INFO  LogExample - this is a log using logger.info()
+19/11/2025 10:58:47 ERROR LogExample - Arithmatic Exception
+
+19/11/2025 10:59:22 ERROR LogExample - Arithmatic Exception
+
+19/11/2025 11:00:36 INFO  LogExample - this is a log using logger.info()
+19/11/2025 11:00:36 DEBUG LogExample - this is the Debug function
+19/11/2025 11:00:36 ERROR LogExample - Arithmatic Exception
+
+19/11/2025 11:19:05 INFO  LogExample - this is a log using logger.info()of Ganesh
+19/11/2025 11:19:05 DEBUG LogExample - this is the Debug function
+19/11/2025 11:19:05 ERROR LogExample - Arithmatic Exception
+
+19/11/2025 11:19:38 INFO  LogExample - Ganeshthis is a log using logger.info()of {}
+19/11/2025 11:19:38 DEBUG LogExample - this is the Debug function
+19/11/2025 11:19:38 ERROR LogExample - Arithmatic Exception
+
+19/11/2025 11:20:00 INFO  LogExample - Ganesh this is a log using logger.info()of Ganesh
+19/11/2025 11:20:00 DEBUG LogExample - this is the Debug function
+19/11/2025 11:20:00 ERROR LogExample - Arithmatic Exception
+
+
+19/11/2025 16:49:48 INFO  LogExample - Ganesh this is a log using logger.info()of Ganesh
+19/11/2025 16:49:48 DEBUG LogExample - this is the Debug function
+19/11/2025 16:49:48 ERROR LogExample - Arithmatic Exception
+
+19/11/2025 17:06:32 INFO  LogExample - Ganesh this is a log using logger.info()of Ganesh
+19/11/2025 17:06:32 DEBUG LogExample - this is the Debug function
+19/11/2025 17:06:32 ERROR LogExample - Arithmatic Exception
+
+19/11/2025 17:10:25 INFO  LogExample - Ganesh this is a log using logger.info()of Ganesh
+19/11/2025 17:10:25 DEBUG LogExample - this is the Debug function
+19/11/2025 17:10:25 ERROR LogExample - Arithmatic Exception

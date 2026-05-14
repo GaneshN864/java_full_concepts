@@ -1,0 +1,9 @@
+
+19/11/2025 10:19:48 INFO  LogExample - this is a log using logger.info()
+19/11/2025 10:19:48 DEBUG LogExample - this is the Debug function
+19/11/2025 10:19:48 ERROR LogExample - Arithmatic Exception
+19/11/2025 10:21:04 INFO  LogExample - this is a log using logger.info()
+19/11/2025 10:21:04 DEBUG LogExample - this is the Debug function
+19/11/2025 10:21:04 ERROR LogExample - Arithmatic Exception
+19/11/2025 10:21:17 INFO  LogExample - this is a log using logger.info()
+19/11/2025 10:21:17 DEBUG LogExample - this is the Debug function
